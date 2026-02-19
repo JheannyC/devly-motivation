@@ -1,0 +1,21 @@
+{
+  "name": "dev-motivation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Generates motivational messages for developers",
+  "keywords": [
+    "motivation",
+    "developer",
+    "cli"
+  ],
+  "author": "Jeane Cardoso",
+  "license": "MIT",
+  "bin": {
+    "dev-motivation": "./index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2"
+  },
+  "type": "module"
+
+}
