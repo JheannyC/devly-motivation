@@ -1,17 +1,20 @@
 {
   "name": "devly-motivation",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "main": "index.js",
   "description": "Generates motivational messages for developers",
   "keywords": [
     "motivation",
     "developer",
+    "messages",
+    "fun",
     "cli"
   ],
   "author": "Jeane Cardoso",
   "license": "MIT",
   "bin": {
-    "devly-motivation": "./index.js"
+    "devly": "./index.js",
+    "devly-motivation": "./index.js"  
   },
   "dependencies": {
     "chalk": "^4.1.2"

@@ -16,4 +16,4 @@ Install globally:
 ## Running
 Run command:
 
-```devly-motivation``` 
+`devly` or `devly-motivation`
